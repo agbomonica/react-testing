@@ -1,0 +1,29 @@
+{
+  "posts": [
+    {
+      "title": "Updated Post",
+      "likes": 12,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "Node TS Course",
+      "likes": 8
+    },
+    {
+      "id": "d1af",
+      "title": "New Post",
+      "likes": 0
+    },
+    {
+      "id": "26d4",
+      "title": "Announcements",
+      "likes": 2
+    },
+    {
+      "id": "5037",
+      "title": "Automated Testing with Vitest",
+      "likes": 1
+    }
+  ]
+}
